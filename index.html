@@ -1,440 +1,304 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sunlimited — Electricien Photovoltaïque</title>
-  <link rel="stylesheet" href="style.css" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sunlimited — Photovoltaïque et bornes de recharge pour copropriétés</title>
+<meta name="description" content="Spécialiste des copropriétés : installations photovoltaïques collectives et infrastructures communes de recharge. Pour les particuliers : panneaux, batterie et borne. Partout en Belgique.">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:title" content="Sunlimited — Photovoltaïque et bornes de recharge">
+<meta property="og:description" content="Installations photovoltaïques collectives et infrastructures communes de recharge pour copropriétés.">
+<meta property="og:image" content="assets/acp-globe-uccle.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+html{scroll-behavior:smooth}
+body{margin:0;background:#F2F6F9}
+a{color:#12324A}a:hover{color:#1C5C88}
+h1,h2,h3{font-family:Quicksand,sans-serif;letter-spacing:-0.01em}
+input,select,textarea{font:inherit}
+</style>
 </head>
 <body>
+<div style="font-family: Inter, system-ui, sans-serif; color: #12324A; background: #F2F6F9; min-height: 100vh">
 
-  <!-- NAV -->
-  <nav class="navbar" id="navbar">
-    <div class="nav-container">
-      <a href="#hero" class="logo">
-        <img src="logo-sunlimited-H.png" alt="Sunlimited" height="44" style="display:block;" />
-      </a>
-      <ul class="nav-links">
-        <li><a href="#services">Services</a></li>
-        <li><a href="#avantages">Avantages</a></li>
-        <li><a href="#realisations">Réalisations</a></li>
-        <li><a href="#contact" class="btn-nav">Devis gratuit</a></li>
-      </ul>
-      <button class="nav-toggle" id="navToggle">&#9776;</button>
-    </div>
-  </nav>
+<!-- HEADER -->
+<header style="background: #1C5C88; color: #FFFFFF">
+<div style="max-width: 1240px; margin: 0 auto; padding: 18px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+<a href="#top" style="display: flex; align-items: center"><img src="assets/logo-sunlimited.png" alt="Sunlimited — You've got the power" style="height: 50px; width: auto; display: block"></a>
+<nav aria-label="Navigation principale" style="display: flex; flex-wrap: wrap; gap: 24px; font-size: 15px"><a href="#coproprietes" style="color: #FFFFFF; text-decoration: none">Copropriétés</a><a href="#particuliers" style="color: #FFFFFF; text-decoration: none">Particuliers</a><a href="#realisations" style="color: #FFFFFF; text-decoration: none">Réalisations</a><a href="#faq" style="color: #FFFFFF; text-decoration: none">FAQ</a></nav>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 16px">
+<a href="mailto:xl@sun-limited.be" style="color: #FFFFFF; text-decoration: none; font-size: 15px">xl@sun-limited.be</a>
+<a href="#contact" style="background: #FADA15; color: #12324A; text-decoration: none; font-weight: 600; padding: 12px 20px; border-radius: 8px; font-size: 15px">Demander une étude</a>
+</div>
+</div>
+</header>
 
-  <!-- HERO -->
-  <section class="hero" id="hero">
-    <div class="hero-overlay"></div>
-    <div class="hero-content">
-      <span class="badge">Electricien certifié — Belgique</span>
-      <h1>L'énergie solaire,<br /><span class="highlight">sans limites.</span></h1>
-      <p>Installation de panneaux photovoltaïques, bornes de recharge et systèmes de stockage par des experts certifiés. Économisez sur votre facture dès la première année.</p>
-      <div class="hero-btns">
-        <a href="#contact" class="btn btn-primary">Obtenir un devis gratuit</a>
-        <a href="#services" class="btn btn-outline">Nos services</a>
-      </div>
-    </div>
-  </section>
+<!-- HERO -->
+<section id="top" style="background: #1C5C88; color: #FFFFFF; padding: 72px 24px 96px">
+<div style="max-width: 1240px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 460px), 1fr)); gap: 56px; align-items: center">
+<div style="display: flex; flex-direction: column; gap: 24px">
+<p style="margin: 0; font-size: 14px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #FADA15">Bruxelles · Wallonie · Flandre</p>
+<h1 style="margin: 0; font-size: clamp(40px, 5.2vw, 64px); line-height: 1.04; font-weight: 700">Panneaux, batterie et borne : une seule installation, un interlocuteur unique</h1>
+<p style="margin: 0; font-size: 19px; line-height: 1.55; color: #DCE8F2; max-width: 560px">Spécialiste des copropriétés, Sunlimited étudie et déploie des installations photovoltaïques collectives et des infrastructures communes de recharge. Pour les particuliers : une installation complète panneaux, batterie et borne.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px">
+<a href="#contact" style="background: #FADA15; color: #12324A; text-decoration: none; font-weight: 600; padding: 16px 24px; border-radius: 8px">Demander une étude gratuite</a>
+<a href="#etude" style="border: 1px solid #9FBCD4; color: #FFFFFF; text-decoration: none; font-weight: 500; padding: 16px 24px; border-radius: 8px">Notre méthode</a>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 16px">
+<p style="margin: 0; font-size: 15px; font-weight: 600; color: #FFFFFF">Votre projet concerne :</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 16px">
+<div style="background: #FFFFFF; color: #12324A; padding: 28px; border-radius: 14px; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; align-items: center; gap: 14px"><span style="width: 52px; height: 52px; border-radius: 12px; background: #FADA15; display: flex; align-items: center; justify-content: center; flex-shrink: 0"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#12324A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="1"></rect><path d="M9 7h1M14 7h1M9 11h1M14 11h1M9 15h1M14 15h1M11 21v-3h2v3"></path></svg></span><div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #1C5C88">Syndic · Conseil</span><span style="font-family: Quicksand, sans-serif; font-size: 24px; font-weight: 700">Copropriété</span></div></div>
+<p style="margin: 0; font-size: 16px; line-height: 1.5; color: #3E5568">Photovoltaïque collectif et infrastructure commune pour bornes de recharge.</p>
+<div style="flex-grow: 1; display: flex; flex-wrap: wrap; align-items: center; align-content: center; gap: 10px"><a href="#copro-pv" style="background: #1C5C88; color: #FFFFFF; text-decoration: none; font-weight: 600; padding: 12px 16px; border-radius: 8px; font-size: 15px">Photovoltaïque →</a><a href="#copro-bornes" style="background: #1C5C88; color: #FFFFFF; text-decoration: none; font-weight: 600; padding: 12px 16px; border-radius: 8px; font-size: 15px">Bornes de recharge →</a></div>
+</div>
+<div style="background: #FFFFFF; color: #12324A; padding: 28px; border-radius: 14px; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; align-items: center; gap: 14px"><span style="width: 52px; height: 52px; border-radius: 12px; background: #FADA15; display: flex; align-items: center; justify-content: center; flex-shrink: 0"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#12324A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 12 4l9 7"></path><path d="M5 10v10h14V10"></path><path d="M10 20v-5h4v5"></path></svg></span><div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #1C5C88">Particulier</span><span style="font-family: Quicksand, sans-serif; font-size: 24px; font-weight: 700">Maison</span></div></div>
+<p style="margin: 0; font-size: 16px; line-height: 1.5; color: #3E5568">Panneaux, batterie et borne de recharge, dimensionnés en un seul ensemble conforme à vos besoins énergétiques.</p>
+<div style="flex-grow: 1; display: flex; flex-wrap: wrap; align-items: center; align-content: center; gap: 10px"><a href="#particuliers" style="background: #1C5C88; color: #FFFFFF; text-decoration: none; font-weight: 600; padding: 12px 16px; border-radius: 8px; font-size: 15px">Installation complète →</a></div>
+</div>
+</div>
+</div>
+</div>
+</section>
 
-  <!-- RUBAN -->
-  <div class="ribbon">
-    <div class="ribbon-inner">
-      <span>✓ Certifié RGE QualiPV</span>
-      <span>✓ Garantie 25 ans</span>
-      <span>✓ Devis sous 48h</span>
-      <span>✓ Financement disponible</span>
-      <span>✓ Primes énergie disponibles</span>
-      <span>✓ SAV réactif</span>
-    </div>
-  </div>
+<!-- BANDEAU ATOUTS -->
+<section style="background: #FADA15; padding: 28px 24px">
+<div style="max-width: 1240px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; font-weight: 600; font-size: 16px">
+<p style="margin: 0">Spécialiste des copropriétés</p>
+<p style="margin: 0">Dossier prêt pour votre AG</p><p style="margin: 0">Étude et devis gratuits</p>
+<p style="margin: 0">Raccordement Sibelga, ORES, Fluvius</p>
+<p style="margin: 0">Intervention SAV sous 3 jours ouvrables</p>
+</div>
+</section>
 
-  <!-- SERVICES -->
-  <section class="services" id="services">
-    <div class="container">
-      <div class="section-header">
-        <span class="tag">Ce que nous faisons</span>
-        <h2>Nos services</h2>
-        <p>De l'étude de faisabilité à la mise en service, nous gérons votre projet solaire de A à Z.</p>
-      </div>
-      <div class="services-grid">
-        <div class="service-card">
-          <div class="service-icon">🏠</div>
-          <h3>Installation résidentielle</h3>
-          <p>Panneaux solaires sur toiture pour maisons individuelles. Étude personnalisée, démarches administratives incluses.</p>
-          <ul>
-            <li>Bilan énergétique offert</li>
-            <li>Pose en une journée</li>
-            <li>Raccordement ORES / Fluvius / Sibelga</li>
-          </ul>
-        </div>
-        <div class="service-card featured">
-          <div class="service-badge">Populaire</div>
-          <div class="service-icon">🏭</div>
-          <h3>Installation professionnelle</h3>
-          <p>Solutions photovoltaïques pour entreprises, entrepôts et bâtiments agricoles. Réduisez votre coût d'exploitation.</p>
-          <ul>
-            <li>Audit énergétique complet</li>
-            <li>Certification Brugel</li>
-            <li>Supervision en temps réel</li>
-          </ul>
-        </div>
-        <div class="service-card">
-          <div class="service-icon">🔋</div>
-          <h3>Stockage d'énergie</h3>
-          <p>Batteries de stockage haute capacité pour maximiser votre autoconsommation et assurer votre indépendance énergétique.</p>
-          <ul>
-            <li>Compatible toutes marques</li>
-            <li>Gestion intelligente</li>
-            <li>Autonomie nocturne</li>
-          </ul>
-        </div>
-        <div class="service-card">
-          <div class="service-icon">⚡</div>
-          <h3>Borne de recharge</h3>
-          <p>Installez une borne IRVE pour recharger votre véhicule électrique avec votre propre énergie solaire.</p>
-          <ul>
-            <li>Charge 7 à 22 kW</li>
-            <li>Gestion de charge dynamique</li>
-            <li>Service de re-facturation</li>
-          </ul>
-        </div>
-        <div class="service-card">
-          <div class="service-icon">🔧</div>
-          <h3>Maintenance & SAV</h3>
-          <p>Contrats de maintenance préventive et curative pour garantir les performances maximales de votre installation.</p>
-          <ul>
-            <li>Nettoyage des panneaux</li>
-            <li>Contrôle onduleur</li>
-            <li>Rapport annuel de production</li>
-          </ul>
-        </div>
-        <div class="service-card">
-          <div class="service-icon">📊</div>
-          <h3>Monitoring & pilotage</h3>
-          <p>Suivez votre production solaire en temps réel depuis votre smartphone et optimisez votre consommation.</p>
-          <ul>
-            <li>Application mobile incluse</li>
-            <li>Alertes en temps réel</li>
-            <li>Statistiques de rentabilité</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
+<!-- ETUDE SUR MESURE -->
+<section id="etude" style="background: #1C5C88; color: #FFFFFF; padding: 104px 24px">
+<div style="max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: 48px">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr)); gap: 48px; align-items: end">
+<div style="display: flex; flex-direction: column; gap: 16px">
+<p style="margin: 0; font-size: 14px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #FADA15">Étude sur mesure</p>
+<h2 style="margin: 0; font-size: clamp(34px, 4vw, 52px); line-height: 1.08">Chaque projet étudié comme si c'était le nôtre</h2>
+</div>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #DCE8F2">Pas de kit standard ni de puissance « au forfait ». Chaque installation est dimensionnée à partir de vos consommations réelles d'aujourd'hui et de celles de demain, pour s'inscrire dans la durée.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px">
+<div style="background: #164B70; border-radius: 14px; padding: 28px; display: flex; flex-direction: column; gap: 10px">
+<span style="font-family: Quicksand, sans-serif; font-size: 15px; font-weight: 700; color: #FADA15">01</span>
+<h3 style="margin: 0; font-size: 21px; color: #FFFFFF">Vos consommations actuelles</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #DCE8F2">Factures et relevés du compteur : production et consommations sont simulées au quart d'heure, pour savoir quand et combien vous consommez.</p>
+</div>
+<div style="background: #164B70; border-radius: 14px; padding: 28px; display: flex; flex-direction: column; gap: 10px">
+<span style="font-family: Quicksand, sans-serif; font-size: 15px; font-weight: 700; color: #FADA15">02</span>
+<h3 style="margin: 0; font-size: 21px; color: #FFFFFF">Vos consommations futures</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #DCE8F2">Voiture électrique, pompe à chaleur, télétravail, famille qui s'agrandit : on anticipe ce qui va changer.</p>
+</div>
+<div style="background: #164B70; border-radius: 14px; padding: 28px; display: flex; flex-direction: column; gap: 10px">
+<span style="font-family: Quicksand, sans-serif; font-size: 15px; font-weight: 700; color: #FADA15">03</span>
+<h3 style="margin: 0; font-size: 21px; color: #FFFFFF">Votre bâtiment</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #DCE8F2">Orientation, inclinaison, ombrages, état de la toiture et du tableau électrique, capacité du raccordement.</p>
+</div>
+<div style="background: #164B70; border-radius: 14px; padding: 28px; display: flex; flex-direction: column; gap: 10px">
+<span style="font-family: Quicksand, sans-serif; font-size: 15px; font-weight: 700; color: #FADA15">04</span>
+<h3 style="margin: 0; font-size: 21px; color: #FFFFFF">Un dimensionnement justifié</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #DCE8F2">Une proposition chiffrée et argumentée : production attendue, part autoconsommée, gain annuel et retour sur investissement.</p>
+</div>
+</div>
+</div>
+</section>
 
-  <!-- AVANTAGES -->
-  <section class="avantages" id="avantages">
-    <div class="container">
-      <div class="avantages-inner">
-        <div class="avantages-text">
-          <span class="tag">Pourquoi nous choisir</span>
-          <h2>Une installation solaire rentable dès la 1ère année</h2>
-          <p>Nous sélectionnons uniquement des équipements de premier choix et optimisons chaque installation pour maximiser votre retour sur investissement.</p>
-          <div class="avantages-list">
-            <div class="avantage-item">
-              <div class="avantage-icon">🎯</div>
-              <div>
-                <h4>Étude personnalisée</h4>
-                <p>Analyse de votre toiture, de votre consommation et du potentiel solaire de votre région.</p>
-              </div>
-            </div>
-            <div class="avantage-item">
-              <div class="avantage-icon">💰</div>
-              <div>
-                <h4>Aides et subventions</h4>
-                <p>Nous vous accompagnons pour obtenir toutes les aides disponibles : primes énergie, Certificat Vert, Certification Brugel.</p>
-              </div>
-            </div>
-            <div class="avantage-item">
-              <div class="avantage-icon">🏆</div>
-              <div>
-                <h4>Matériel premium</h4>
-                <p>Panneaux Tier 1, onduleurs européens, garantie constructeur 25 ans sur les modules.</p>
-              </div>
-            </div>
-            <div class="avantage-item">
-              <div class="avantage-icon">📞</div>
-              <div>
-                <h4>Accompagnement complet</h4>
-                <p>De la signature du contrat à la mise en service, un interlocuteur unique pour votre projet.</p>
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="avantages-visual">
-          <div class="savings-card">
-            <h3>Simulation d'économies</h3>
-            <p class="savings-subtitle">Pour une installation de 6 kWc</p>
-            <div class="savings-row">
-              <span>Production annuelle</span>
-              <strong>7 200 kWh</strong>
-            </div>
-            <div class="savings-row">
-              <span>Économies / an</span>
-              <strong class="green">~ 1 440 €</strong>
-            </div>
-            <div class="savings-row">
-              <span>Retour sur investissement</span>
-              <strong>8 à 10 ans</strong>
-            </div>
-            <div class="savings-row">
-              <span>Durée de vie</span>
-              <strong>+25 ans</strong>
-            </div>
-            <div class="savings-highlight">
-              <span>CO₂ évité</span>
-              <strong>~2,5 T/an 🌱</strong>
-            </div>
-            <a href="#contact" class="btn btn-primary btn-full">Calculer mes économies</a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
+<!-- COPROPRIETES -->
+<section id="coproprietes" style="background: #F2F6F9; padding: 104px 24px">
+<div style="max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 16px; max-width: 780px">
+<p style="margin: 0; font-size: 14px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #1C5C88">Copropriétés · ACP</p>
+<h2 style="margin: 0; font-size: clamp(32px, 3.6vw, 46px); line-height: 1.1">Deux services pensés pour les copropriétés</h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #3E5568">Nous travaillons quasi exclusivement pour des copropriétés. Produire de l'énergie sur la toiture commune, équiper le parking pour la mobilité électrique : deux projets distincts, que nous menons séparément ou ensemble, avec le syndic et le conseil de copropriété.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 32px; align-items: center; background: #FFFFFF; border-radius: 18px; padding: clamp(28px, 4vw, 44px)">
+<div style="flex: 1 1 280px; display: flex; flex-direction: column; gap: 12px">
+<span style="font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #1C5C88">Pourquoi maintenant</span>
+<h3 style="margin: 0; font-size: clamp(24px, 2.6vw, 32px); line-height: 1.15">Pour une copropriété, c'est le bon moment</h3>
+<div style="display: flex; flex-direction: column; gap: 2px; margin-top: 8px"><span style="font-family: Quicksand, sans-serif; font-size: 40px; font-weight: 700; color: #1C5C88; line-height: 1">3 à 6 ans</span><span style="font-size: 14px; color: #3E5568">de retour sur investissement en moyenne sur nos chantiers bruxellois</span></div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 24px; flex: 3 1 520px; min-width: 0"><div style="display: flex; flex-direction: column; gap: 8px; border-top: 3px solid #FADA15; padding-top: 16px"><h4 style="margin: 0; font-family: Quicksand, sans-serif; font-size: 19px">Des prix instables</h4><p style="margin: 0; font-size: 15px; line-height: 1.55; color: #3E5568">Les prix de l'énergie restent imprévisibles. Produire sur sa toiture met les charges communes à l'abri.</p></div><div style="display: flex; flex-direction: column; gap: 8px; border-top: 3px solid #FADA15; padding-top: 16px"><h4 style="margin: 0; font-family: Quicksand, sans-serif; font-size: 19px">Des aides régionales</h4><p style="margin: 0; font-size: 15px; line-height: 1.55; color: #3E5568">Selon la région, la production peut être soutenue : à Bruxelles, les certificats verts rémunèrent la production pendant 10 ans.</p></div><div style="display: flex; flex-direction: column; gap: 8px; border-top: 3px solid #FADA15; padding-top: 16px"><h4 style="margin: 0; font-family: Quicksand, sans-serif; font-size: 19px">Un meilleur PEB</h4><p style="margin: 0; font-size: 15px; line-height: 1.55; color: #3E5568">Les panneaux améliorent le certificat PEB des appartements : un atout pour chaque copropriétaire.</p></div><div style="display: flex; flex-direction: column; gap: 8px; border-top: 3px solid #FADA15; padding-top: 16px"><h4 style="margin: 0; font-family: Quicksand, sans-serif; font-size: 19px">Aussi pour les bailleurs</h4><p style="margin: 0; font-size: 15px; line-height: 1.55; color: #3E5568">Copropriétaires non occupants compris : économies, aides et partage d'énergie renflouent le fonds de réserve.</p></div></div>
+</div>
+<div id="copro-pv" style="background: #FFFFFF; border-radius: 18px; padding: clamp(28px, 4vw, 48px); display: flex; flex-direction: column; gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 14px; max-width: 820px">
+<div style="display: flex; align-items: center; gap: 14px"><span style="width: 52px; height: 52px; border-radius: 12px; background: #FADA15; display: flex; align-items: center; justify-content: center; flex-shrink: 0"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#12324A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18 6 6h12l3 12z"></path><path d="M4.5 12h15M12 6v12M9 6l-1 12M15 6l1 12"></path></svg></span><span style="font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #1C5C88">Service 1 · Photovoltaïque</span></div>
+<h3 style="margin: 0; font-size: clamp(26px, 2.8vw, 36px); line-height: 1.15">Le photovoltaïque collectif</h3>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #3E5568">La toiture commune devient une source d'énergie pour l'immeuble et pour ses occupants, et réduit durablement les charges communes.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px"><div style="background: #F2F6F9; border-radius: 14px; padding: 24px; display: flex; flex-direction: column; gap: 12px"><span style="width: 52px; height: 52px; border-radius: 50%; background: #FADA15; display: flex; align-items: center; justify-content: center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#12324A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18H6z"></path><path d="M9 7h6M9 11h6M12 15v3"></path></svg></span><h4 style="margin: 0; font-family: Quicksand, sans-serif; font-size: 19px; color: #12324A">Électricité des communs</h4><p style="margin: 0; font-size: 15px; line-height: 1.55; color: #3E5568">Ascenseurs, éclairage, ventilation, chaufferie : la toiture alimente les parties communes et allège les charges de tous.</p></div><div style="background: #F2F6F9; border-radius: 14px; padding: 24px; display: flex; flex-direction: column; gap: 12px"><span style="width: 52px; height: 52px; border-radius: 50%; background: #FADA15; display: flex; align-items: center; justify-content: center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#12324A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="12" r="2.5"></circle><circle cx="18" cy="6" r="2.5"></circle><circle cx="18" cy="18" r="2.5"></circle><path d="M8.3 11 15.7 7M8.3 13l7.4 4"></path></svg></span><h4 style="margin: 0; font-family: Quicksand, sans-serif; font-size: 19px; color: #12324A">Partage d'énergie</h4><p style="margin: 0; font-size: 15px; line-height: 1.55; color: #3E5568">Le surplus d'un compteur commun alimente les autres, ou les appartements participants, selon le cadre de votre région.</p></div><div style="background: #F2F6F9; border-radius: 14px; padding: 24px; display: flex; flex-direction: column; gap: 12px"><span style="width: 52px; height: 52px; border-radius: 50%; background: #FADA15; display: flex; align-items: center; justify-content: center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#12324A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"></rect><path d="M9 2h6M12 8l-2 4h4l-2 4"></path></svg></span><h4 style="margin: 0; font-family: Quicksand, sans-serif; font-size: 19px; color: #12324A">Stockage collectif</h4><p style="margin: 0; font-size: 15px; line-height: 1.55; color: #3E5568">Une batterie pour les communs augmente la part d'énergie consommée sur place, notamment le soir.</p></div><div style="background: #F2F6F9; border-radius: 14px; padding: 24px; display: flex; flex-direction: column; gap: 12px"><span style="width: 52px; height: 52px; border-radius: 50%; background: #FADA15; display: flex; align-items: center; justify-content: center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#12324A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M4 19h16"></path><path d="M7 15l4-4 3 3 5-6"></path></svg></span><h4 style="margin: 0; font-family: Quicksand, sans-serif; font-size: 19px; color: #12324A">Suivi pour l'AG</h4><p style="margin: 0; font-size: 15px; line-height: 1.55; color: #3E5568">Monitoring en temps réel et rapport de production annuel à présenter aux copropriétaires.</p></div></div>
+<div style="display: flex; flex-direction: column; gap: 20px; border-top: 1px solid #DDE6EE; padding-top: 28px">
+<h4 style="margin: 0; font-family: Quicksand, sans-serif; font-size: 22px">Votre toiture entre de bonnes mains</h4>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 22px 32px"><div style="display: flex; gap: 16px; align-items: flex-start"><span style="width: 44px; height: 44px; border-radius: 12px; background: #F2F6F9; display: flex; align-items: center; justify-content: center; flex-shrink: 0"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1C5C88" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 12 4l9 7"></path><path d="M12 14v7M9 18l3 3 3-3"></path></svg></span><div style="display: flex; flex-direction: column; gap: 4px"><strong style="font-family: Quicksand, sans-serif; font-size: 17px">Sans percement</strong><span style="font-size: 15px; line-height: 1.55; color: #3E5568">Câbles passés par une ancienne cheminée ou le long d'une descente d'eaux pluviales. Si un percement est inévitable : col de cygne posé par notre couvreur partenaire, avec garantie d'étanchéité.</span></div></div><div style="display: flex; gap: 16px; align-items: flex-start"><span style="width: 44px; height: 44px; border-radius: 12px; background: #F2F6F9; display: flex; align-items: center; justify-content: center; flex-shrink: 0"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1C5C88" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20h18"></path><path d="M6 20v-4h3v4M15 20v-4h3v4"></path><path d="M4 16l8-8 8 8"></path></svg></span><div style="display: flex; flex-direction: column; gap: 4px"><strong style="font-family: Quicksand, sans-serif; font-size: 17px">Tous types de toitures</strong><span style="font-size: 15px; line-height: 1.55; color: #3E5568">Tuiles, ardoises, toitures plates : pieds boosters posés à même la membrane, sur gravier ou toiture végétale.</span></div></div><div style="display: flex; gap: 16px; align-items: flex-start"><span style="width: 44px; height: 44px; border-radius: 12px; background: #F2F6F9; display: flex; align-items: center; justify-content: center; flex-shrink: 0"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1C5C88" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"></rect><path d="M3 9h18M3 15h18M9 3v18M15 3v18"></path></svg></span><div style="display: flex; flex-direction: column; gap: 4px"><strong style="font-family: Quicksand, sans-serif; font-size: 17px">Calepinage sur mesure</strong><span style="font-size: 15px; line-height: 1.55; color: #3E5568">Implantation autour des obstacles et des ombrages, dénivelés intégrés dès l'étude, câbles résistants aux UV.</span></div></div><div style="display: flex; gap: 16px; align-items: flex-start"><span style="width: 44px; height: 44px; border-radius: 12px; background: #F2F6F9; display: flex; align-items: center; justify-content: center; flex-shrink: 0"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1C5C88" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"></path><path d="M9 12l2 2 4-4"></path></svg></span><div style="display: flex; flex-direction: column; gap: 4px"><strong style="font-family: Quicksand, sans-serif; font-size: 17px">Seuils réglementaires</strong><span style="font-size: 15px; line-height: 1.55; color: #3E5568">Puissance analysée au regard des seuils du régulateur régional ; armoire de découplage prévue au-delà de 30 kVA d'onduleur.</span></div></div></div>
+</div>
+</div>
+<div id="copro-bornes" style="background: #1C5C88; color: #FFFFFF; border-radius: 18px; padding: clamp(28px, 4vw, 48px); display: flex; flex-direction: column; gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 14px; max-width: 820px">
+<div style="display: flex; align-items: center; gap: 14px"><span style="width: 52px; height: 52px; border-radius: 12px; background: #FADA15; display: flex; align-items: center; justify-content: center; flex-shrink: 0"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#12324A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="10" height="18" rx="2"></rect><path d="M14 9h2a2 2 0 0 1 2 2v5a1.5 1.5 0 0 0 3 0V8l-2-2M9 8l-2 4h4l-2 4"></path></svg></span><span style="font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #FADA15">Service 2 · Bornes de recharge</span></div>
+<h3 style="margin: 0; font-size: clamp(26px, 2.8vw, 36px); line-height: 1.15">Une infrastructure commune, prête pour les bornes de tous les copropriétaires</h3>
+<p style="margin: 0; font-size: 17px; line-height: 1.5; color: #DCE8F2">Toutes marques, au rythme de chacun, dans le respect des législations en vigueur.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; align-items: stretch; gap: 10px"><div style="flex: 1 1 150px; background: #FFFFFF; color: #12324A; border-radius: 14px; padding: 20px; display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center"><span style="width: 56px; height: 56px; border-radius: 50%; background: #FADA15; display: flex; align-items: center; justify-content: center"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#12324A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v6M8 8h8v4a4 4 0 0 1-8 0zM12 16v6"></path></svg></span><strong style="font-family: Quicksand, sans-serif; font-size: 17px">Raccordement</strong></div><div style="display: flex; align-items: center; justify-content: center"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#FADA15" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></div><div style="flex: 1 1 150px; background: #FFFFFF; color: #12324A; border-radius: 14px; padding: 20px; display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center"><span style="width: 56px; height: 56px; border-radius: 50%; background: #FADA15; display: flex; align-items: center; justify-content: center"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#12324A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"></rect><path d="M8 7v4M12 7v4M16 7v4M8 15h8"></path></svg></span><strong style="font-family: Quicksand, sans-serif; font-size: 17px">Tableau dédié</strong></div><div style="display: flex; align-items: center; justify-content: center"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#FADA15" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></div><div style="flex: 1 1 150px; background: #FFFFFF; color: #12324A; border-radius: 14px; padding: 20px; display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center"><span style="width: 56px; height: 56px; border-radius: 50%; background: #FADA15; display: flex; align-items: center; justify-content: center"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#12324A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h6a3 3 0 0 1 3 3v4a3 3 0 0 0 3 3h6"></path><circle cx="3" cy="7" r="1"></circle><circle cx="21" cy="17" r="1"></circle></svg></span><strong style="font-family: Quicksand, sans-serif; font-size: 17px">Câblage commun</strong></div><div style="display: flex; align-items: center; justify-content: center"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#FADA15" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></div><div style="flex: 1 1 150px; background: #FFFFFF; color: #12324A; border-radius: 14px; padding: 20px; display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center"><span style="width: 56px; height: 56px; border-radius: 50%; background: #FADA15; display: flex; align-items: center; justify-content: center"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#12324A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="10" height="18" rx="2"></rect><path d="M14 9h2a2 2 0 0 1 2 2v5a1.5 1.5 0 0 0 3 0V8l-2-2M9 8l-2 4h4l-2 4"></path></svg></span><strong style="font-family: Quicksand, sans-serif; font-size: 17px">Bornes individuelles</strong></div></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px"><div style="display: flex; align-items: flex-start; gap: 14px; background: #164B70; border-radius: 12px; padding: 20px"><span style="width: 48px; height: 48px; border-radius: 50%; border: 2px solid #FADA15; display: flex; align-items: center; justify-content: center; flex-shrink: 0"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FADA15" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 16a8 8 0 1 1 16 0"></path><path d="M12 16l4-5"></path></svg></span><div style="display: flex; flex-direction: column; gap: 2px"><strong style="font-family: Quicksand, sans-serif; font-size: 17px; color: #FFFFFF">Étude de puissance</strong><span style="font-size: 14px; line-height: 1.5; color: #DCE8F2">Nous vérifions ce que le raccordement de l'immeuble permet, et le faisons renforcer si nécessaire.</span></div></div><div style="display: flex; align-items: flex-start; gap: 14px; background: #164B70; border-radius: 12px; padding: 20px"><span style="width: 48px; height: 48px; border-radius: 50%; border: 2px solid #FADA15; display: flex; align-items: center; justify-content: center; flex-shrink: 0"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FADA15" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12V4h8l10 10-8 8z"></path><circle cx="7.5" cy="8.5" r="1.5"></circle></svg></span><div style="display: flex; flex-direction: column; gap: 2px"><strong style="font-family: Quicksand, sans-serif; font-size: 17px; color: #FFFFFF">Toutes marques</strong><span style="font-size: 14px; line-height: 1.5; color: #DCE8F2">L'infrastructure accueille toutes les bornes modernes : chaque copropriétaire choisit la sienne.</span></div></div><div style="display: flex; align-items: flex-start; gap: 14px; background: #164B70; border-radius: 12px; padding: 20px"><span style="width: 48px; height: 48px; border-radius: 50%; border: 2px solid #FADA15; display: flex; align-items: center; justify-content: center; flex-shrink: 0"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FADA15" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg></span><div style="display: flex; flex-direction: column; gap: 2px"><strong style="font-family: Quicksand, sans-serif; font-size: 17px; color: #FFFFFF">Au rythme de chacun</strong><span style="font-size: 14px; line-height: 1.5; color: #DCE8F2">Chaque emplacement peut être équipé à tout moment, sans nouveaux travaux lourds.</span></div></div><div style="display: flex; align-items: flex-start; gap: 14px; background: #164B70; border-radius: 12px; padding: 20px"><span style="width: 48px; height: 48px; border-radius: 50%; border: 2px solid #FADA15; display: flex; align-items: center; justify-content: center; flex-shrink: 0"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FADA15" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 0 0-14-5l-2 2M4 13a8 8 0 0 0 14 5l2-2"></path><path d="M4 4v4h4M20 20v-4h-4"></path></svg></span><div style="display: flex; flex-direction: column; gap: 2px"><strong style="font-family: Quicksand, sans-serif; font-size: 17px; color: #FFFFFF">Bornes existantes</strong><span style="font-size: 14px; line-height: 1.5; color: #DCE8F2">Les bornes déjà installées sont rapatriées sur la nouvelle infrastructure.</span></div></div><div style="display: flex; align-items: flex-start; gap: 14px; background: #164B70; border-radius: 12px; padding: 20px"><span style="width: 48px; height: 48px; border-radius: 50%; border: 2px solid #FADA15; display: flex; align-items: center; justify-content: center; flex-shrink: 0"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FADA15" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h10M4 12h4M12 12h8M4 18h12"></path><circle cx="16" cy="6" r="2"></circle><circle cx="10" cy="12" r="2"></circle><circle cx="18" cy="18" r="2"></circle></svg></span><div style="display: flex; flex-direction: column; gap: 2px"><strong style="font-family: Quicksand, sans-serif; font-size: 17px; color: #FFFFFF">Load balancing</strong><span style="font-size: 14px; line-height: 1.5; color: #DCE8F2">La puissance est répartie entre les voitures en charge, sans dépasser la capacité du raccordement.</span></div></div><div style="display: flex; align-items: flex-start; gap: 14px; background: #164B70; border-radius: 12px; padding: 20px"><span style="width: 48px; height: 48px; border-radius: 50%; border: 2px solid #FADA15; display: flex; align-items: center; justify-content: center; flex-shrink: 0"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FADA15" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"></rect><path d="M8 8h8M8 13h3M13 13h3M8 17h8"></path></svg></span><div style="display: flex; flex-direction: column; gap: 2px"><strong style="font-family: Quicksand, sans-serif; font-size: 17px; color: #FFFFFF">Comptage</strong><span style="font-size: 14px; line-height: 1.5; color: #DCE8F2">Le tableau dédié mesure la consommation de chaque emplacement.</span></div></div><div style="display: flex; align-items: flex-start; gap: 14px; background: #164B70; border-radius: 12px; padding: 20px"><span style="width: 48px; height: 48px; border-radius: 50%; border: 2px solid #FADA15; display: flex; align-items: center; justify-content: center; flex-shrink: 0"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FADA15" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"></path><path d="M9 12l2 2 4-4"></path></svg></span><div style="display: flex; flex-direction: column; gap: 2px"><strong style="font-family: Quicksand, sans-serif; font-size: 17px; color: #FFFFFF">Conformité</strong><span style="font-size: 14px; line-height: 1.5; color: #DCE8F2">Conçue dans le respect des législations en vigueur, sécurité électrique et prévention incendie comprises.</span></div></div><div style="display: flex; align-items: flex-start; gap: 14px; background: #164B70; border-radius: 12px; padding: 20px"><span style="width: 48px; height: 48px; border-radius: 50%; border: 2px solid #FADA15; display: flex; align-items: center; justify-content: center; flex-shrink: 0"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FADA15" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="6"></circle><path d="M9 14l-2 7 5-3 5 3-2-7"></path></svg></span><div style="display: flex; flex-direction: column; gap: 2px"><strong style="font-family: Quicksand, sans-serif; font-size: 17px; color: #FFFFFF">Contrôle agréé</strong><span style="font-size: 14px; line-height: 1.5; color: #DCE8F2">L'installation est réceptionnée par un organisme de contrôle agréé avant mise en service.</span></div></div></div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 24px; padding-top: 16px">
+<h3 style="margin: 0; font-size: 26px">Nous gérons tout, de A à Z</h3>
+<ol style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 24px 16px"><li style="border-top: 3px solid #FADA15; padding-top: 16px; display: flex; flex-direction: column; gap: 6px"><span style="font-family: Quicksand, sans-serif; font-size: 32px; font-weight: 700">1</span><strong style="font-size: 17px">Rendez-vous avec le gestionnaire de réseau</strong><span style="font-size: 15px; line-height: 1.5; color: #3E5568">Raccordement vérifié, renforcé si nécessaire (Sibelga, ORES, Fluvius…).</span></li><li style="border-top: 3px solid #FADA15; padding-top: 16px; display: flex; flex-direction: column; gap: 6px"><span style="font-family: Quicksand, sans-serif; font-size: 32px; font-weight: 700">2</span><strong style="font-size: 17px">Étude et offre</strong><span style="font-size: 15px; line-height: 1.5; color: #3E5568">Calepinage, puissance et rentabilité propres à l'immeuble.</span></li><li style="border-top: 3px solid #FADA15; padding-top: 16px; display: flex; flex-direction: column; gap: 6px"><span style="font-family: Quicksand, sans-serif; font-size: 32px; font-weight: 700">3</span><strong style="font-size: 17px">Présentation en AG</strong><span style="font-size: 15px; line-height: 1.5; color: #3E5568">Nous présentons le projet et répondons aux copropriétaires.</span></li><li style="border-top: 3px solid #FADA15; padding-top: 16px; display: flex; flex-direction: column; gap: 6px"><span style="font-family: Quicksand, sans-serif; font-size: 32px; font-weight: 700">4</span><strong style="font-size: 17px">Installation</strong><span style="font-size: 15px; line-height: 1.5; color: #3E5568">Quelques jours de chantier, planifiés avec le syndic.</span></li><li style="border-top: 3px solid #FADA15; padding-top: 16px; display: flex; flex-direction: column; gap: 6px"><span style="font-family: Quicksand, sans-serif; font-size: 32px; font-weight: 700">5</span><strong style="font-size: 17px">Contrôle agréé</strong><span style="font-size: 15px; line-height: 1.5; color: #3E5568">Réception par un organisme de contrôle agréé.</span></li><li style="border-top: 3px solid #FADA15; padding-top: 16px; display: flex; flex-direction: column; gap: 6px"><span style="font-family: Quicksand, sans-serif; font-size: 32px; font-weight: 700">6</span><strong style="font-size: 17px">Certification</strong><span style="font-size: 15px; line-height: 1.5; color: #3E5568">Démarches auprès du régulateur régional pour les aides, comme les certificats verts à Bruxelles.</span></li><li style="border-top: 3px solid #FADA15; padding-top: 16px; display: flex; flex-direction: column; gap: 6px"><span style="font-family: Quicksand, sans-serif; font-size: 32px; font-weight: 700">7</span><strong style="font-size: 17px">Déclaration au GRD</strong><span style="font-size: 15px; line-height: 1.5; color: #3E5568">Mise en service déclarée au gestionnaire de réseau.</span></li><li style="border-top: 3px solid #FADA15; padding-top: 16px; display: flex; flex-direction: column; gap: 6px"><span style="font-family: Quicksand, sans-serif; font-size: 32px; font-weight: 700">8</span><strong style="font-size: 17px">Suivi et service</strong><span style="font-size: 15px; line-height: 1.5; color: #3E5568">Monitoring et intervention sous 3 jours ouvrables.</span></li></ol>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 20px">
+<div style="background: #FFFFFF; border-radius: 16px; padding: 32px; display: flex; flex-direction: column; gap: 18px">
+<span style="font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #1C5C88">Syndic · Votre part</span>
+<h3 style="margin: 0; font-size: 24px">Trois choses, c'est tout</h3>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 12px; font-size: 16px; line-height: 1.5"><li style="display: flex; gap: 12px; color: #12324A"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1C5C88" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0; margin-top: 2px"><path d="M5 12l5 5 9-10"></path></svg><span>Nous transmettre les factures d'électricité des communs</span></li><li style="display: flex; gap: 12px; color: #12324A"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1C5C88" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0; margin-top: 2px"><path d="M5 12l5 5 9-10"></path></svg><span>Consulter le conseil de copropriété et inscrire le point à l'ordre du jour de l'AG</span></li><li style="display: flex; gap: 12px; color: #12324A"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1C5C88" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0; margin-top: 2px"><path d="M5 12l5 5 9-10"></path></svg><span>Donner accès à la toiture, au parking et au local électrique</span></li></ul>
+</div>
+<div style="background: #12324A; color: #FFFFFF; border-radius: 16px; padding: 32px; display: flex; flex-direction: column; gap: 18px">
+<span style="font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #FADA15">Sunlimited · Notre part</span>
+<h3 style="margin: 0; font-size: 24px">Tout le reste</h3>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 12px; font-size: 16px; line-height: 1.5"><li style="display: flex; gap: 12px; color: #FFFFFF"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FADA15" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0; margin-top: 2px"><path d="M5 12l5 5 9-10"></path></svg><span>Étude, calepinage et offre</span></li><li style="display: flex; gap: 12px; color: #FFFFFF"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FADA15" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0; margin-top: 2px"><path d="M5 12l5 5 9-10"></path></svg><span>Démarches auprès du gestionnaire de réseau</span></li><li style="display: flex; gap: 12px; color: #FFFFFF"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FADA15" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0; margin-top: 2px"><path d="M5 12l5 5 9-10"></path></svg><span>Présentation en assemblée générale</span></li><li style="display: flex; gap: 12px; color: #FFFFFF"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FADA15" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0; margin-top: 2px"><path d="M5 12l5 5 9-10"></path></svg><span>Chantier et contrôle agréé</span></li><li style="display: flex; gap: 12px; color: #FFFFFF"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FADA15" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0; margin-top: 2px"><path d="M5 12l5 5 9-10"></path></svg><span>Certification et déclarations</span></li><li style="display: flex; gap: 12px; color: #FFFFFF"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FADA15" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0; margin-top: 2px"><path d="M5 12l5 5 9-10"></path></svg><span>Monitoring et service après-vente</span></li></ul>
+</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px; background: #FADA15; color: #12324A; border-radius: 14px; padding: 32px">
+<div style="display: flex; flex-direction: column; gap: 6px; max-width: 760px"><p style="margin: 0; font-family: Quicksand, sans-serif; font-size: 26px; font-weight: 700">Un immeuble en tête ?</p><p style="margin: 0; font-size: 17px; line-height: 1.5">Envoyez-nous son adresse et les factures d'électricité des communs : nous revenons vers vous avec une étude sur mesure.</p></div>
+<a href="#contact" style="background: #12324A; color: #FFFFFF; text-decoration: none; font-weight: 600; padding: 14px 20px; border-radius: 8px; font-size: 15px">Faire étudier mon immeuble</a>
+</div>
+</div>
+</section>
 
-  <!-- REALISATIONS -->
-  <section class="realisations" id="realisations">
-    <div class="container">
-      <div class="section-header">
-        <span class="tag">Nos chantiers</span>
-        <h2>Réalisations récentes</h2>
-        <p>Découvrez quelques-unes de nos installations réalisées en Belgique, principalement sur des copropriétés et immeubles collectifs.</p>
-      </div>
-      <div class="realisations-grid">
-        <div class="realisation-card">
-          <div class="realisation-img img1"></div>
-          <div class="realisation-info">
-            <span class="realisation-tag">Copropriété</span>
-            <h4>ACP Hoover Cerisiers — Bruxelles</h4>
-            <p>Installation complète sur immeuble résidentiel · Raccordement Sibelga</p>
-          </div>
-        </div>
-        <div class="realisation-card">
-          <div class="realisation-img img2"></div>
-          <div class="realisation-info">
-            <span class="realisation-tag">Copropriété</span>
-            <h4>ACP REG I & II — Bruxelles</h4>
-            <p>Double résidence · grande installation collective · Monitoring avancé</p>
-          </div>
-        </div>
-        <div class="realisation-card">
-          <div class="realisation-img img3"></div>
-          <div class="realisation-info">
-            <span class="realisation-tag">Résidentiel collectif</span>
-            <h4>ACP Schuman II & III — Bruxelles</h4>
-            <p>Vue drone · installation sur tour résidentielle · production mutualisée</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
+<!-- PARTICULIERS -->
+<section id="particuliers" style="background: #FFFFFF; padding: 104px 24px">
+<div style="max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 16px; max-width: 780px">
+<p style="margin: 0; font-size: 14px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #1C5C88">Particuliers · Installation complète</p>
+<h2 style="margin: 0; font-size: clamp(32px, 3.6vw, 46px); line-height: 1.1">Trois équipements qui travaillent ensemble, un seul chantier</h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #3E5568">Quand panneaux, batterie et borne sont pensés ensemble, chaque kWh produit sur votre toit trouve une utilité : la maison d'abord, la batterie ensuite, la voiture quand il y a du surplus.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px">
+<div style="background: #F2F6F9; border-radius: 14px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
+<span style="width: 52px; height: 52px; border-radius: 12px; background: #FADA15; display: flex; align-items: center; justify-content: center; flex-shrink: 0"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#12324A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18 6 6h12l3 12z"></path><path d="M4.5 12h15M12 6v12M9 6l-1 12M15 6l1 12"></path></svg></span>
+<span style="font-size: 13px; font-weight: 600; color: #1C5C88">01 · Produire</span>
+<h3 style="margin: 0; font-size: 22px">Panneaux photovoltaïques</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #3E5568">Modules haut rendement et onduleur dimensionnés selon votre toiture et vos consommations.</p>
+</div>
+<div style="background: #F2F6F9; border-radius: 14px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
+<span style="width: 52px; height: 52px; border-radius: 12px; background: #FADA15; display: flex; align-items: center; justify-content: center; flex-shrink: 0"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#12324A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"></rect><path d="M9 2h6M12 8l-2 4h4l-2 4"></path></svg></span>
+<span style="font-size: 13px; font-weight: 600; color: #1C5C88">02 · Stocker</span>
+<h3 style="margin: 0; font-size: 22px">Batterie</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #3E5568">Le surplus de midi est gardé pour le soir, et vos pics de consommation sont lissés.</p>
+</div>
+<div style="background: #F2F6F9; border-radius: 14px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
+<span style="width: 52px; height: 52px; border-radius: 12px; background: #FADA15; display: flex; align-items: center; justify-content: center; flex-shrink: 0"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#12324A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="10" height="18" rx="2"></rect><path d="M14 9h2a2 2 0 0 1 2 2v5a1.5 1.5 0 0 0 3 0V8l-2-2M9 8l-2 4h4l-2 4"></path></svg></span>
+<span style="font-size: 13px; font-weight: 600; color: #1C5C88">03 · Recharger</span>
+<h3 style="margin: 0; font-size: 22px">Borne de recharge</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #3E5568">De 7 à 22 kW, avec gestion de charge : la voiture se recharge en priorité au solaire.</p>
+</div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr)); gap: 40px; align-items: start">
+<div style="display: flex; flex-direction: column; gap: 20px">
+<h3 style="margin: 0; font-size: 24px">Un seul devis, un seul interlocuteur</h3>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 12px; font-size: 16px; line-height: 1.5; color: #12324A"><li style="display: flex; gap: 12px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1C5C88" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0; margin-top: 2px"><path d="M5 12l5 5 9-10"></path></svg><span>Batterie et borne compatibles avec l'onduleur dès le départ</span></li><li style="display: flex; gap: 12px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1C5C88" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0; margin-top: 2px"><path d="M5 12l5 5 9-10"></path></svg><span>Pilotage et suivi de toute l'installation depuis une application</span></li><li style="display: flex; gap: 12px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1C5C88" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0; margin-top: 2px"><path d="M5 12l5 5 9-10"></path></svg><span>Possibilité de compléter plus tard une installation existante</span></li><li style="display: flex; gap: 12px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1C5C88" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0; margin-top: 2px"><path d="M5 12l5 5 9-10"></path></svg><span>Démarches incluses : raccordement, contrôle RGIE, primes et aides selon votre région</span></li></ul>
+<div style="display: flex"><a href="#contact" style="background: #1C5C88; color: #FFFFFF; text-decoration: none; font-weight: 600; padding: 14px 20px; border-radius: 8px; font-size: 15px">Étudier mon installation</a></div>
+</div>
+</div>
+</div>
+</section>
 
-  <!-- TEMOIGNAGES -->
-  <section class="temoignages">
-    <div class="container">
-      <div class="section-header light">
-        <span class="tag tag-light">Avis clients</span>
-        <h2>Ils nous font confiance</h2>
-      </div>
-      <div class="carousel-wrapper">
-        <button class="carousel-btn carousel-prev" id="prevBtn">&#8592;</button>
-        <div class="carousel-track-container">
-          <div class="temoignages-carousel" id="carousel">
+<!-- REALISATIONS -->
+<section id="realisations" style="background: #1C5C88; color: #FFFFFF; padding: 104px 24px">
+<div style="max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: 40px">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr)); gap: 40px; align-items: end">
+<div style="display: flex; flex-direction: column; gap: 14px">
+<p style="margin: 0; font-size: 14px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #FADA15">Réalisations</p>
+<h2 style="margin: 0; font-size: clamp(32px, 3.6vw, 46px); line-height: 1.1">Des copropriétés qui produisent déjà leur énergie</h2>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 40px"><div style="display: flex; flex-direction: column; gap: 4px"><span style="font-family: Quicksand, sans-serif; font-size: 44px; font-weight: 700; color: #FADA15; line-height: 1">28</span><span style="font-size: 14px; color: #DCE8F2">installations en 2026</span></div><div style="display: flex; flex-direction: column; gap: 4px"><span style="font-family: Quicksand, sans-serif; font-size: 44px; font-weight: 700; color: #FADA15; line-height: 1">1 667</span><span style="font-size: 14px; color: #DCE8F2">panneaux posés</span></div><div style="display: flex; flex-direction: column; gap: 4px"><span style="font-family: Quicksand, sans-serif; font-size: 44px; font-weight: 700; color: #FADA15; line-height: 1">845 kWc</span><span style="font-size: 14px; color: #DCE8F2">de puissance installée</span></div></div>
+</div>
+<article style="background: #164B70; border-radius: 18px; overflow: hidden; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 460px), 1fr))">
+<img loading="lazy" src="assets/acp-globe-uccle.jpg" alt="Toiture de l'ACP Globe I à Uccle équipée de panneaux solaires sur trois orientations" style="width: 100%; height: 100%; min-height: 360px; object-fit: cover; display: block">
+<div style="padding: clamp(28px, 4vw, 44px); display: flex; flex-direction: column; gap: 22px">
+<div style="display: flex; flex-direction: column; gap: 4px"><span style="font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #FADA15">Copropriété · Uccle</span><h3 style="margin: 0; font-size: 30px">ACP Globe I</h3></div>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #DCE8F2">Offre retenue après appel d'offres : meilleur prix au Wc et seule solution sur trois orientations, pour étaler la production sur toute la journée.</p>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px"><div style="display: flex; flex-direction: column; gap: 4px"><span style="font-family: Quicksand, sans-serif; font-size: 30px; font-weight: 700; color: #FADA15; line-height: 1">70</span><span style="font-size: 14px; color: #DCE8F2">panneaux · 35,7 kWc</span></div><div style="display: flex; flex-direction: column; gap: 4px"><span style="font-family: Quicksand, sans-serif; font-size: 30px; font-weight: 700; color: #FADA15; line-height: 1">−47 %</span><span style="font-size: 14px; color: #DCE8F2">de consommation électrique des communs</span></div><div style="display: flex; flex-direction: column; gap: 4px"><span style="font-family: Quicksand, sans-serif; font-size: 30px; font-weight: 700; color: #FADA15; line-height: 1">4,4 ans</span><span style="font-size: 14px; color: #DCE8F2">de retour sur investissement</span></div><div style="display: flex; flex-direction: column; gap: 4px"><span style="font-family: Quicksand, sans-serif; font-size: 30px; font-weight: 700; color: #FADA15; line-height: 1">8 391 €</span><span style="font-size: 14px; color: #DCE8F2">d'économie par an</span></div></div>
+</div>
+</article>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 20px">
+<article style="background: #164B70; border-radius: 16px; overflow: hidden; display: flex; flex-direction: column">
+<img loading="lazy" src="assets/acp-bata-forest.jpg" alt="Toiture de l'ACP Bata à Forest équipée de panneaux full black" style="width: 100%; height: 280px; object-fit: cover; display: block">
+<div style="padding: 28px; display: flex; flex-direction: column; gap: 18px; flex-grow: 1">
+<div style="display: flex; flex-direction: column; gap: 4px"><span style="font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #FADA15">Copropriété · Forest</span><h3 style="margin: 0; font-size: 24px">ACP Bata</h3></div>
+<div style="display: flex; flex-wrap: wrap; gap: 28px"><div style="display: flex; flex-direction: column; gap: 4px"><span style="font-family: Quicksand, sans-serif; font-size: 30px; font-weight: 700; color: #FADA15; line-height: 1">144</span><span style="font-size: 14px; color: #DCE8F2">panneaux</span></div><div style="display: flex; flex-direction: column; gap: 4px"><span style="font-family: Quicksand, sans-serif; font-size: 30px; font-weight: 700; color: #FADA15; line-height: 1">70,9 kWc</span><span style="font-size: 14px; color: #DCE8F2">installés</span></div></div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px"><span style="background: #2A6B99; border-radius: 999px; padding: 6px 12px; font-size: 13px; font-weight: 500">Deux compteurs communs équipés</span><span style="background: #2A6B99; border-radius: 999px; padding: 6px 12px; font-size: 13px; font-weight: 500">Manutention par nacelle</span><span style="background: #2A6B99; border-radius: 999px; padding: 6px 12px; font-size: 13px; font-weight: 500">Panneaux full black côté cour</span></div>
+</div>
+</article>
+<article style="background: #164B70; border-radius: 16px; overflow: hidden; display: flex; flex-direction: column">
+<img loading="lazy" src="assets/maison-dilbeek.jpg" alt="Maison à Dilbeek avec panneaux solaires noirs en toiture" style="width: 100%; height: 280px; object-fit: cover; display: block">
+<div style="padding: 28px; display: flex; flex-direction: column; gap: 18px; flex-grow: 1">
+<div style="display: flex; flex-direction: column; gap: 4px"><span style="font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #FADA15">Maison · Dilbeek</span><h3 style="margin: 0; font-size: 24px">Installation complète</h3></div>
+<div style="display: flex; flex-wrap: wrap; gap: 28px"><div style="display: flex; flex-direction: column; gap: 4px"><span style="font-family: Quicksand, sans-serif; font-size: 30px; font-weight: 700; color: #FADA15; line-height: 1">12 kWc</span><span style="font-size: 14px; color: #DCE8F2">de panneaux</span></div><div style="display: flex; flex-direction: column; gap: 4px"><span style="font-family: Quicksand, sans-serif; font-size: 30px; font-weight: 700; color: #FADA15; line-height: 1">10 kW</span><span style="font-size: 14px; color: #DCE8F2">de batterie</span></div></div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px"><span style="background: #2A6B99; border-radius: 999px; padding: 6px 12px; font-size: 13px; font-weight: 500">Onduleur Delta 3×230 V</span><span style="background: #2A6B99; border-radius: 999px; padding: 6px 12px; font-size: 13px; font-weight: 500">Batterie</span><span style="background: #2A6B99; border-radius: 999px; padding: 6px 12px; font-size: 13px; font-weight: 500">Borne de recharge</span></div>
+</div>
+</article>
+</div>
+</div>
+</section>
 
-            <div class="temoignage-card">
-              <div class="stars">★★★★★</div>
-              <p>"Ils ont répondu à toutes nos questions, du premier contact jusqu'à la mise en service. Une équipe à l'écoute et très disponible. On recommande sans hésiter !"</p>
-              <div class="client">
-                <div class="avatar">M</div>
-                <div>
-                  <strong>Marc D.</strong>
-                  <span>Co-propriétaire, Bruxelles</span>
-                </div>
-              </div>
-            </div>
+<!-- FAQ -->
+<section id="faq" style="background: #F2F6F9; padding: 104px 24px">
+<div style="max-width: 900px; margin: 0 auto; display: flex; flex-direction: column; gap: 32px">
+<h2 style="margin: 0; font-size: clamp(32px, 3.6vw, 46px); line-height: 1.1">Questions fréquentes</h2>
+<div style="display: flex; flex-direction: column; gap: 12px"><details style="background: #FFFFFF; border-radius: 12px; padding: 22px 26px"><summary style="font-weight: 600; font-size: 18px; cursor: pointer">Chaque copropriétaire peut-il choisir la marque de sa borne ?</summary><p style="margin: 14px 0 0; font-size: 16px; line-height: 1.6; color: #3E5568">Oui. L'infrastructure commune est conçue pour accueillir des bornes individuelles de toutes marques, raccordées à un point prévu sur chaque emplacement.</p></details><details style="background: #FFFFFF; border-radius: 12px; padding: 22px 26px"><summary style="font-weight: 600; font-size: 18px; cursor: pointer">J'ai déjà une borne dans le parking, que devient-elle ?</summary><p style="margin: 14px 0 0; font-size: 16px; line-height: 1.6; color: #3E5568">Elle n'est pas perdue : nous la rapatrions sur la nouvelle infrastructure commune de recharge. Une fois raccordée, elle bénéficie comme les autres de la gestion de charge et du comptage, dans le respect des législations en vigueur.</p></details><details style="background: #FFFFFF; border-radius: 12px; padding: 22px 26px"><summary style="font-weight: 600; font-size: 18px; cursor: pointer">Qui paie l'infrastructure, et qui paie la borne ?</summary><p style="margin: 14px 0 0; font-size: 16px; line-height: 1.6; color: #3E5568">En général, la copropriété finance l'infrastructure commune et chaque copropriétaire finance sa propre borne au moment où il en a besoin. Nous présentons les options de répartition dans le dossier pour l'AG.</p></details><details style="background: #FFFFFF; border-radius: 12px; padding: 22px 26px"><summary style="font-weight: 600; font-size: 18px; cursor: pointer">Comment l'énergie solaire est-elle répartie dans une copropriété ?</summary><p style="margin: 14px 0 0; font-size: 16px; line-height: 1.6; color: #3E5568">Elle peut alimenter les communs, être partagée entre occupants participants, ou les deux. Nous présentons les options possibles selon votre région et votre immeuble.</p></details><details style="background: #FFFFFF; border-radius: 12px; padding: 22px 26px"><summary style="font-weight: 600; font-size: 18px; cursor: pointer">Une batterie est-elle rentable chez moi ?</summary><p style="margin: 14px 0 0; font-size: 16px; line-height: 1.6; color: #3E5568">Elle l'est d'autant plus que vous consommez le soir ou rechargez une voiture. Notre étude compare le scénario avec et sans batterie, chiffres à l'appui.</p></details><details style="background: #FFFFFF; border-radius: 12px; padding: 22px 26px"><summary style="font-weight: 600; font-size: 18px; cursor: pointer">J'ai déjà des panneaux. Pouvez-vous ajouter une borne ou une batterie ?</summary><p style="margin: 14px 0 0; font-size: 16px; line-height: 1.6; color: #3E5568">Oui. Nous vérifions la compatibilité de votre installation et proposons la solution la plus simple pour la compléter.</p></details></div>
+</div>
+</section>
 
-            <div class="temoignage-card">
-              <div class="stars">★★★★★</div>
-              <p>"Travail impeccable, silencieux et soigné. L'équipe est très serviable et a su s'adapter aux contraintes de notre immeuble. Rien à redire !"</p>
-              <div class="client">
-                <div class="avatar">S</div>
-                <div>
-                  <strong>Sophie L.</strong>
-                  <span>Membre du conseil, Liège</span>
-                </div>
-              </div>
-            </div>
+<!-- CONTACT -->
+<section id="contact" style="background: #FFFFFF; padding: 104px 24px">
+<div style="max-width: 1240px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 56px">
+<div style="display: flex; flex-direction: column; gap: 20px">
+<p style="margin: 0; font-size: 14px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #1C5C88">Contact</p>
+<h2 style="margin: 0; font-size: clamp(32px, 3.6vw, 46px); line-height: 1.1">Parlons de votre projet</h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #3E5568">Pour une copropriété, indiquez l'adresse de l'immeuble et envoyez-nous si possible les factures d'électricité des communs à <a href="mailto:xl@sun-limited.be">xl@sun-limited.be</a>. Pour une maison, décrivez simplement votre projet. Nous revenons vers vous avec une étude sur mesure.</p>
+<div style="display: flex; flex-direction: column; gap: 14px; font-size: 17px">
+<a href="tel:+32478821092" style="text-decoration: none; font-weight: 600">+32 478 82 10 92</a>
+<a href="mailto:xl@sun-limited.be" style="text-decoration: none; font-weight: 600">xl@sun-limited.be</a>
+</div>
+</div>
+<form action="https://formsubmit.co/xl@sun-limited.be" method="POST" style="background: #F2F6F9; border-radius: 16px; padding: 32px; display: flex; flex-direction: column; gap: 16px">
+<input type="hidden" name="_subject" value="Nouvelle demande depuis sun-limited.be">
+<input type="hidden" name="_template" value="table">
+<input type="text" name="_honey" style="display: none" tabindex="-1" autocomplete="off">
+<fieldset style="border: 0; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 12px">
+<legend style="font-weight: 600; margin-bottom: 10px">Vous êtes</legend>
+<label style="display: flex; align-items: center; gap: 8px; background: #FFFFFF; padding: 12px 16px; border-radius: 8px"><input type="radio" name="profil" value="Syndic / conseil de copropriété" checked="checked"> Syndic / conseil de copropriété</label>
+<label style="display: flex; align-items: center; gap: 8px; background: #FFFFFF; padding: 12px 16px; border-radius: 8px"><input type="radio" name="profil" value="Copropriétaire"> Copropriétaire</label>
+<label style="display: flex; align-items: center; gap: 8px; background: #FFFFFF; padding: 12px 16px; border-radius: 8px"><input type="radio" name="profil" value="Propriétaire d'une maison"> Propriétaire d'une maison</label>
+</fieldset>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px">
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 500">Nom<input type="text" name="nom" style="padding: 12px; border: 1px solid #B9C7D3; border-radius: 8px; background: #FFFFFF"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 500">Téléphone<input type="tel" name="telephone" style="padding: 12px; border: 1px solid #B9C7D3; border-radius: 8px; background: #FFFFFF"></label>
+</div>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 500">E-mail<input type="email" name="email" required style="padding: 12px; border: 1px solid #B9C7D3; border-radius: 8px; background: #FFFFFF"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 500">Adresse du bâtiment<input type="text" name="adresse_batiment" style="padding: 12px; border: 1px solid #B9C7D3; border-radius: 8px; background: #FFFFFF"></label>
+<fieldset style="border: 0; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 12px">
+<legend style="font-size: 14px; font-weight: 500; margin-bottom: 8px">Votre projet concerne</legend><label style="display: flex; align-items: center; gap: 8px"><input type="checkbox" name="interet[]" value="Infrastructure de recharge (copropriété)"> Infrastructure de recharge (copropriété)</label><label style="display: flex; align-items: center; gap: 8px"><input type="checkbox" name="interet[]" value="Panneaux"> Panneaux</label><label style="display: flex; align-items: center; gap: 8px"><input type="checkbox" name="interet[]" value="Batterie"> Batterie</label><label style="display: flex; align-items: center; gap: 8px"><input type="checkbox" name="interet[]" value="Borne de recharge"> Borne de recharge</label><label style="display: flex; align-items: center; gap: 8px"><input type="checkbox" name="interet[]" value="Maintenance"> Maintenance</label></fieldset>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 500">Votre projet<textarea name="message" rows="4" style="padding: 12px; border: 1px solid #B9C7D3; border-radius: 8px; background: #FFFFFF"></textarea></label>
+<button type="submit" style="background: #1C5C88; color: #FFFFFF; border: 0; border-radius: 8px; padding: 16px 24px; font-weight: 600; font-size: 16px; cursor: pointer; min-height: 48px">Envoyer ma demande</button>
+</form>
+</div>
+</section>
 
-            <div class="temoignage-card">
-              <div class="stars">★★★★★</div>
-              <p>"Partenaire fiable, excellent suivi de chantier. Ils ont pris en main toutes les démarches administratives avec Sibelga. Un vrai gain de temps pour notre syndic."</p>
-              <div class="client">
-                <div class="avatar">P</div>
-                <div>
-                  <strong>Pierre M.</strong>
-                  <span>Syndic, Namur</span>
-                </div>
-              </div>
-            </div>
+<!-- FOOTER -->
+<footer style="background: #1C5C88; color: #DCE8F2; padding: 40px 24px">
+<div style="max-width: 1240px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; font-size: 14px">
+<img src="assets/logo-sunlimited.png" alt="Sunlimited" style="height: 40px; width: auto; display: block; flex-basis: 100%; max-width: 175px; object-fit: contain; object-position: left"><span>© 2026 Sunlimited · Boulevard Sylvain Dupuis 233/2, 1070 Anderlecht · TVA BE1031871944 · IBAN BE60 7390 2901 9670</span>
+<span>+32 478 82 10 92 · xl@sun-limited.be</span>
+</div>
+</footer>
 
-            <div class="temoignage-card">
-              <div class="stars">★★★★★</div>
-              <p>"Nous gérons plusieurs copropriétés et Sunlimited est devenu notre partenaire de référence. Sérieux, réactif, et les dossiers sont toujours bien ficelés."</p>
-              <div class="client">
-                <div class="avatar">J</div>
-                <div>
-                  <strong>Jean-François B.</strong>
-                  <span>Syndic, Bruxelles</span>
-                </div>
-              </div>
-            </div>
-
-            <div class="temoignage-card">
-              <div class="stars">★★★★★</div>
-              <p>"En tant que membre du conseil de copropriété, j'avais des doutes sur la faisabilité du projet. L'équipe nous a tout expliqué clairement et le résultat est là."</p>
-              <div class="client">
-                <div class="avatar">I</div>
-                <div>
-                  <strong>Isabelle V.</strong>
-                  <span>Membre du conseil, Ixelles</span>
-                </div>
-              </div>
-            </div>
-
-            <div class="temoignage-card">
-              <div class="stars">★★★★★</div>
-              <p>"Chantier propre, équipe ponctuelle et discrète. Les co-propriétaires n'ont eu aucune plainte durant les travaux. Le monitoring en temps réel est un vrai plus."</p>
-              <div class="client">
-                <div class="avatar">T</div>
-                <div>
-                  <strong>Thomas R.</strong>
-                  <span>Co-propriétaire, Uccle</span>
-                </div>
-              </div>
-            </div>
-
-          </div>
-        </div>
-        <button class="carousel-btn carousel-next" id="nextBtn">&#8594;</button>
-      </div>
-      <div class="carousel-dots" id="carouselDots"></div>
-    </div>
-  </section>
-
-  <!-- CONTACT -->
-  <section class="contact" id="contact">
-    <div class="container">
-      <div class="contact-inner">
-        <div class="contact-info">
-          <span class="tag">Contactez-nous</span>
-          <h2>Votre projet solaire commence ici</h2>
-          <p>Obtenez votre devis gratuit et personnalisé sous 48h. Nos experts analysent votre situation et vous proposent la solution la plus adaptée.</p>
-          <div class="contact-details">
-            <div class="contact-item">
-              <span class="contact-icon">📞</span>
-              <div>
-                <strong>+32 478 82 10 92</strong>
-                <span>Lun–Ven, 8h–18h</span>
-              </div>
-            </div>
-            <div class="contact-item">
-              <span class="contact-icon">✉</span>
-              <div>
-                <strong>xl@sun-limited.be</strong>
-                <span>Réponse sous 24h</span>
-              </div>
-            </div>
-            <div class="contact-item">
-              <span class="contact-icon">📍</span>
-              <div>
-                <strong>Boulevard Sylvain Dupuis 233/2, 1070 Anderlecht</strong>
-                <span>Interventions partout en Belgique</span>
-              </div>
-            </div>
-          </div>
-        </div>
-        <form class="contact-form" id="contactForm">
-          <div class="form-row">
-            <div class="form-group">
-              <label>Prénom</label>
-              <input type="text" placeholder="Jean" required />
-            </div>
-            <div class="form-group">
-              <label>Nom</label>
-              <input type="text" placeholder="Dupont" required />
-            </div>
-          </div>
-          <div class="form-group">
-            <label>Email</label>
-            <input type="email" placeholder="jean.dupont@email.com" required />
-          </div>
-          <div class="form-group">
-            <label>Téléphone</label>
-            <input type="tel" placeholder="06 XX XX XX XX" />
-          </div>
-          <div class="form-group">
-            <label>Type de projet</label>
-            <select>
-              <option value="">Sélectionnez...</option>
-              <option>Installation résidentielle</option>
-              <option>Installation professionnelle</option>
-              <option>Stockage / batterie</option>
-              <option>Borne de recharge</option>
-              <option>Maintenance</option>
-              <option>Autre</option>
-            </select>
-          </div>
-          <div class="form-group">
-            <label>Message</label>
-            <textarea rows="4" placeholder="Décrivez votre projet..."></textarea>
-          </div>
-          <button type="submit" class="btn btn-primary btn-full">Envoyer ma demande de devis</button>
-          <p class="form-note">* Devis gratuit et sans engagement. Nous vous répondons sous 48h.</p>
-        </form>
-      </div>
-    </div>
-  </section>
-
-  <!-- FOOTER -->
-  <footer class="footer">
-    <div class="container">
-      <div class="footer-grid">
-        <div class="footer-brand">
-          <a href="#hero" class="logo">
-            <img src="logo-sunlimited-H-blue.png" alt="Sunlimited" height="52" style="display:block;border-radius:8px;" />
-          </a>
-          <p>Votre électricien spécialisé en énergie solaire en Belgique. Interventions partout sur le territoire.</p>
-        </div>
-        <div class="footer-links">
-          <h4>Services</h4>
-          <ul>
-            <li><a href="#services">Installation résidentielle</a></li>
-            <li><a href="#services">Installation professionnelle</a></li>
-            <li><a href="#services">Stockage d'énergie</a></li>
-            <li><a href="#services">Borne de recharge</a></li>
-            <li><a href="#services">Maintenance</a></li>
-          </ul>
-        </div>
-        <div class="footer-links">
-          <h4>Contact</h4>
-          <ul>
-            <li>+32 489 35 31 00</li>
-            <li>xl@sun-limited.be</li>
-            <li>Partout en Belgique</li>
-          </ul>
-        </div>
-      </div>
-      <div class="footer-bottom">
-        <p>© 2026 SunUnlimited — Tous droits réservés</p>
-      </div>
-    </div>
-  </footer>
-
-  <script src="script.js"></script>
+</div>
 </body>
 </html>
