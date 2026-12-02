@@ -1,7 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://sun-limited.be/</loc>
     <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sun-limited.be/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://sun-limited.be/nl/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sun-limited.be/en/"/>
+  </url>
+  <url>
+    <loc>https://sun-limited.be/nl/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sun-limited.be/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://sun-limited.be/nl/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sun-limited.be/en/"/>
+  </url>
+  <url>
+    <loc>https://sun-limited.be/en/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sun-limited.be/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://sun-limited.be/nl/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sun-limited.be/en/"/>
   </url>
 </urlset>
