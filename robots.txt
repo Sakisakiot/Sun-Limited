@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /Guidelines-Sunlimited.pdf
+
+Sitemap: https://sun-limited.be/sitemap.xml
