@@ -298,5 +298,45 @@ input,select,textarea{font:inherit}
 </footer>
 
 </div>
+
+<!-- POPUP CONGÉS FIN D'ANNÉE 2026 (s'affiche jusqu'au 31/12/2026 inclus) -->
+<style>
+#sl-xmas{position:fixed;inset:0;z-index:9999;display:none;align-items:center;justify-content:center;padding:20px;background:rgba(18,50,74,.55);backdrop-filter:blur(2px)}
+#sl-xmas.sl-open{display:flex;animation:slFade .35s ease}
+#sl-xmas .sl-card{position:relative;width:100%;max-width:580px;aspect-ratio:4/3;border-radius:22px;overflow:hidden;background:#1C5C88 url("../assets/conges-noel-2026.jpg") center/cover no-repeat;box-shadow:0 24px 60px rgba(0,0,0,.35);color:#fff;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:28px 70px;box-sizing:border-box;font-family:Inter,system-ui,sans-serif;animation:slPop .45s cubic-bezier(.2,.9,.3,1.2)}
+#sl-xmas .sl-kicker{font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:#F9C41A;font-weight:600;margin:0 0 10px}
+#sl-xmas .sl-title{font-family:Quicksand,sans-serif;font-weight:700;font-size:clamp(40px,9vw,66px);line-height:1;margin:0 0 18px;color:#fff;letter-spacing:-.01em}
+#sl-xmas .sl-dates{margin:0;padding:12px 0;border-top:1px solid rgba(255,255,255,.45);border-bottom:1px solid rgba(255,255,255,.45);font-size:clamp(15px,3.4vw,18px);font-weight:600;line-height:1.4;width:100%}
+#sl-xmas .sl-sub{margin:12px 0 16px;font-size:14px;line-height:1.5;color:#DCE8F2}
+#sl-xmas .sl-cta{display:inline-block;background:#F9C41A;color:#12324A;font-weight:600;font-size:15px;text-decoration:none;padding:11px 24px;border-radius:999px}
+#sl-xmas .sl-cta:hover{background:#ffd54a;color:#12324A}
+#sl-xmas .sl-close{position:absolute;top:14px;right:14px;width:36px;height:36px;border-radius:50%;border:0;background:rgba(18,50,74,.75);color:#fff;font-size:22px;line-height:36px;cursor:pointer;padding:0}
+#sl-xmas .sl-close:hover{background:#12324A}
+@media (max-width:520px){#sl-xmas .sl-card{aspect-ratio:auto;min-height:440px;padding:40px 28px}}
+@keyframes slFade{from{opacity:0}to{opacity:1}}
+@keyframes slPop{from{transform:scale(.92);opacity:0}to{transform:none;opacity:1}}
+</style>
+<div id="sl-xmas" role="dialog" aria-modal="true" aria-label="Eindejaarsverlof">
+<div class="sl-card">
+<button type="button" class="sl-close" aria-label="Sluiten">&times;</button>
+<p class="sl-kicker">Beste wensen voor 2027</p>
+<h2 class="sl-title">Prettige<br>feestdagen</h2>
+<p class="sl-dates">Wij zijn met verlof van 23/12 tot en met 31/12</p>
+<p class="sl-sub">Een project in gedachten? Neem vóór 23 december contact met ons op.</p>
+<a class="sl-cta" href="#contact">Contacteer ons</a>
+</div>
+</div>
+<script>
+(function(){
+var end=new Date("2027-01-01T00:00:00+01:00"),key="sl-conges-2026",el=document.getElementById("sl-xmas");
+if(!el||new Date()>=end)return;
+try{if(localStorage.getItem(key))return;}catch(e){}
+function close(){el.classList.remove("sl-open");try{localStorage.setItem(key,"1");}catch(e){}document.removeEventListener("keydown",esc);}
+function esc(e){if(e.key==="Escape")close();}
+el.addEventListener("click",function(e){if(e.target===el||e.target.closest(".sl-close")||e.target.closest(".sl-cta"))close();});
+setTimeout(function(){el.classList.add("sl-open");document.addEventListener("keydown",esc);var b=el.querySelector(".sl-close");if(b)b.focus();},1200);
+})();
+</script>
+<!-- FIN POPUP CONGÉS -->
 </body>
 </html>
